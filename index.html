@@ -172,33 +172,23 @@
     </section>
 
     <!-- ===================== PROGRAM STRUCTURE YEAR 3-5 ===================== -->
-    <section class="program-section darker-bg">
+    <section class="program-section-v2">
         <div class="container anim-fade-up">
             <h2>Program Structure: Year 3–5</h2>
-            <h3 class="program-subtitle">Deep Research &amp; Doctoral Phase</h3>
+            <h3 class="program-subtitle-v2">Doctoral Research Phase</h3>
+            <p class="program-desc-v2">Your doctoral journey is supervised by a <strong>University Professor</strong> and an <strong>Industry Mentor</strong>, ensuring your research bridges academic rigor with real-world impact. Publish in indexed journals, present at conferences, and pursue patents.</p>
 
-            <div class="program-grid">
-                <div class="prog-card dark-card">
-                    <h4>Research Area Selection</h4>
-                    <p>Choose your doctoral specialization aligned with industry or academic research frontiers.</p>
-                </div>
-                <div class="prog-card dark-card">
-                    <h4>Thesis &amp; Publication</h4>
-                    <p>Minimum 2 research papers published in indexed journals. Industry or academic thesis.</p>
-                </div>
-                <div class="prog-card dark-card">
-                    <h4>Doctoral Defense</h4>
-                    <p>Final evaluation panel with academic and industry experts.</p>
-                </div>
-                <div class="prog-card dark-card">
-                    <h4>Internship / Industry Immersion</h4>
-                </div>
-                <div class="prog-card dark-card">
-                    <h4>International Conference Submissions</h4>
-                </div>
-                <div class="prog-card dark-card">
-                    <h4>Ph.D Degree Awarded</h4>
-                </div>
+            <h4 class="research-domains-title">Research Domains</h4>
+
+            <div class="research-domains-grid">
+                <div class="domain-card">AI Platforms &amp; Data Products</div>
+                <div class="domain-card">Enterprise AI Systems</div>
+                <div class="domain-card">FinTech AI</div>
+                <div class="domain-card">Healthcare AI</div>
+                <div class="domain-card">EdTech AI</div>
+                <div class="domain-card">Autonomous Systems</div>
+                <div class="domain-card">LLM Optimization</div>
+                <div class="domain-card">Responsible AI</div>
             </div>
         </div>
     </section>
@@ -337,83 +327,112 @@
                 identify driven minds with research potential.</p>
 
             <!-- Zigzag Flowchart -->
-            <div class="flowchart">
+            <div class="admission-flowchart">
+                <!-- SVG Connecting Lines -->
+                <svg class="flow-lines" viewBox="0 0 1000 360" preserveAspectRatio="xMidYMid meet">
+                    <!-- Connection from Application to Screening -->
+                    <path d="M 80 120 
+                             L 80 300 
+                             Q 80 320 100 320 
+                             L 180 320 
+                             Q 200 320 200 300 
+                             L 200 250" 
+                          stroke="#1a7a9e" stroke-width="2" fill="none"/>
+                    
+                    <!-- Connection from Screening to Entrance Exam -->
+                    <path d="M 200 250 
+                             L 200 50 
+                             Q 200 30 220 30 
+                             L 480 30 
+                             Q 500 30 500 50 
+                             L 500 120" 
+                          stroke="#1a7a9e" stroke-width="2" fill="none"/>
+                    
+                    <!-- Connection from Entrance Exam to Assessment -->
+                    <path d="M 500 120 
+                             L 500 300 
+                             Q 500 320 520 320 
+                             L 780 320 
+                             Q 800 320 800 300 
+                             L 800 250" 
+                          stroke="#1a7a9e" stroke-width="2" fill="none"/>
+                    
+                    <!-- Connection from Assessment to Enrollment -->
+                    <path d="M 800 250 
+                             L 800 50 
+                             Q 800 30 820 30 
+                             L 900 30" 
+                          stroke="#1a7a9e" stroke-width="2" fill="none"/>
+                    
+                    <!-- Final line down from Enrollment -->
+                    <!-- <path d="M 920 120 L 920 300" stroke="#1a7a9e" stroke-width="2" fill="none"/> -->
+                    
+                    <!-- Start dot (bottom of Application line) -->
+                    <circle cx="80" cy="120" r="7" fill="#1a7a9e"/>
+                    
+                    <!-- End dot (bottom of Enrollment line) -->
+                    <!-- <circle cx="920" cy="300" r="7" fill="#1a7a9e"/> -->
+                    
+                    <!-- Arrow pointing UP into Screening -->
+                    <polygon points="200,190 193,202 207,202" fill="#1a7a9e"/>
+                    
+                    <!-- Arrow pointing DOWN into Entrance Exam (from above) -->
+                    <polygon points="500,195 493,183 507,183" fill="#1a7a9e"/>
+                    
+                    <!-- Arrow pointing DOWN from Entrance Exam (to Assessment) -->
+                    <!-- <polygon points="500,155 493,157 507,157" fill="#1a7a9e"/> -->
+                    
+                    <!-- Arrow pointing UP into Assessment -->
+                    <polygon points="800,190 793,202 807,202" fill="#1a7a9e"/>
+                    
+                    <!-- Arrow pointing DOWN into Enrollment -->
+                    <!-- <polygon points="920,120 913,108 927,108" fill="#1a7a9e"/> -->
+                </svg>
 
-                <!-- Start dot -->
-                <div class="flow-dot flow-dot-start"></div>
-
-                <!-- Step 1: Application (TOP) -->
-                <div class="flow-col flow-col-top">
+                <!-- Step 1: Application (Top-Left) -->
+                <div class="flow-item item-1">
                     <div class="flow-box">
                         <strong>Application</strong>
-                        <span>Submit required documents</span>
-                    </div>
-                    <div class="flow-connector flow-down">
-                        <!-- vertical line going down -->
-                        <div class="flow-vline"></div>
-                        <div class="flow-arrow flow-arrow-down"></div>
+                        <span>Submit required<br>documents</span>
                     </div>
                 </div>
 
-                <!-- Step 2: Screening (BOTTOM) -->
-                <div class="flow-col flow-col-bottom">
-                    <div class="flow-connector flow-up">
-                        <div class="flow-arrow flow-arrow-up"></div>
-                        <div class="flow-vline"></div>
-                    </div>
+                <!-- Step 2: Screening (Bottom-Center-Left) -->
+                <div class="flow-item item-2">
                     <div class="flow-box">
                         <strong>Screening</strong>
                         <span>Eligibility review</span>
                     </div>
                 </div>
 
-                <!-- Step 3: Entrance Exam (TOP) -->
-                <div class="flow-col flow-col-top">
+                <!-- Step 3: Entrance Exam (Top-Center) -->
+                <div class="flow-item item-3">
                     <div class="flow-box">
                         <strong>Entrance<br>Exam</strong>
                         <span>Exam held in April</span>
                     </div>
-                    <div class="flow-connector flow-down">
-                        <div class="flow-vline"></div>
-                        <div class="flow-arrow flow-arrow-down"></div>
-                    </div>
                 </div>
 
-                <!-- Step 4: Assessment (BOTTOM) -->
-                <div class="flow-col flow-col-bottom">
-                    <div class="flow-connector flow-up">
-                        <div class="flow-arrow flow-arrow-up"></div>
-                        <div class="flow-vline"></div>
-                    </div>
+                <!-- Step 4: Assessment (Bottom-Center-Right) -->
+                <div class="flow-item item-4">
                     <div class="flow-box">
                         <strong>Assessment</strong>
-                        <span>Research aptitude &amp; interaction</span>
+                        <span>Research aptitude<br>& interaction</span>
                     </div>
                 </div>
 
-                <!-- Step 5: Enrollment (TOP) -->
-                <div class="flow-col flow-col-top">
+                <!-- Step 5: Enrollment (Top-Right) -->
+                <div class="flow-item item-5">
                     <div class="flow-box">
                         <strong>Enrollment</strong>
-                        <span>Offer acceptance and onboarding</span>
-                    </div>
-                    <div class="flow-connector flow-down">
-                        <!-- no arrow, just placeholder to align -->
-                        <div class="flow-vline-spacer"></div>
+                        <span>Offer acceptance<br>and onboarding</span>
                     </div>
                 </div>
-
-                <!-- End dot -->
-                <div class="flow-dot flow-dot-end"></div>
-
-                <!-- Horizontal connecting line -->
-                <div class="flow-hline"></div>
-
             </div>
 
             <!-- Notice -->
             <div class="admission-notice">
-                <span class="notice-icon">□</span>
+                <span class="notice-icon">☐</span>
                 <p>Seats are strictly limited to ensure focused, high-quality research mentorship for every admitted
                     scholar.</p>
             </div>

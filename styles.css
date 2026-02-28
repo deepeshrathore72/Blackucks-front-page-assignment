@@ -30,7 +30,7 @@ html {
 }
 
 body {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Petrona', Georgia, serif;
     color: var(--text-dark);
     background: var(--white);
     line-height: 1.65;
@@ -39,11 +39,11 @@ body {
 
 
 @font-face {
-    font-family: "DM Sans", sans-serif;
-  src: local("DM Sans"), local("DM-Sans");
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+    font-family: 'Petrona';
+    src: local('Petrona');
+    font-optical-sizing: auto;
+    font-weight: 100 900;
+    font-style: normal;
 }
 
 .container {
@@ -544,7 +544,7 @@ body {
 }
 
 .program-section-v2 h2 {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Petrona', Georgia, serif;
     font-size: 2.4rem;
     font-weight: 700;
     color: var(--text-dark);
@@ -553,7 +553,7 @@ body {
 }
 
 .program-subtitle-v2 {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Petrona', Georgia, serif;
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--text-dark);
@@ -561,7 +561,7 @@ body {
 }
 
 .program-desc-v2 {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Petrona', Georgia, serif;
     font-size: 1rem;
     font-weight: 400;
     color: var(--text-dark);
@@ -575,7 +575,7 @@ body {
 }
 
 .research-domains-title {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Petrona', Georgia, serif;
     font-size: 1.3rem;
     font-weight: 700;
     color: var(--text-dark);
@@ -596,7 +596,7 @@ body {
     border-left: 8px solid rgba(40, 128, 187, 0.7);
     border-radius: 10px;
     padding: 28px 24px;
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Petrona', Georgia, serif;
     font-size: 1rem;
     font-weight: 600;
     color: var(--text-dark);
@@ -618,11 +618,11 @@ body {
     .research-domains-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .program-section-v2 h2 {
         font-size: 1.8rem;
     }
-    
+
     .program-subtitle-v2 {
         font-size: 1.2rem;
     }
@@ -1411,7 +1411,7 @@ body {
         transform: none;
         padding: 20px;
     }
-    
+
     .flow-item {
         position: relative;
         top: auto !important;
@@ -1420,11 +1420,11 @@ body {
         bottom: auto !important;
         transform: none !important;
     }
-    
+
     .flow-lines {
         display: none;
     }
-    
+
     .admission-flowchart .flow-box {
         width: 220px;
         min-height: 90px;
@@ -2085,11 +2085,15 @@ body {
     width: 100%;
     height: 100%;
     border-radius: 0;
-    background-color: #9fb8cc;  /* mid-grey-blue placeholder */
+    background-color: #9fb8cc;
+    /* mid-grey-blue placeholder */
     background-size: cover;
     background-position: center top;
 }
-.cta-lead-bg::after { content: ""; }
+
+.cta-lead-bg::after {
+    content: "";
+}
 
 /* Overlay keeps card visible over the image */
 .cta-lead-overlay {
@@ -2170,6 +2174,7 @@ body {
     text-decoration: none;
     transition: all 0.25s ease;
 }
+
 .btn-book:hover {
     background: #1e3a5f;
     color: #fff;
@@ -2201,11 +2206,15 @@ body {
     width: 100%;
     height: 100%;
     border-radius: 0;
-    background-color: #7a9db8;   /* placeholder — replace with campus image */
+    background-color: #7a9db8;
+    /* placeholder — replace with campus image */
     background-size: cover;
     background-position: center;
 }
-.bb-footer-bg::after { content: ""; }
+
+.bb-footer-bg::after {
+    content: "";
+}
 
 .bb-footer-overlay {
     position: relative;
